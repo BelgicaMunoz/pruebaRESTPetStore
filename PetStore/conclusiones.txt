@@ -1,0 +1,16 @@
+PRUEBA - API PETSTORE 
+
+Este proyecto consistió en la automatización de pruebas para los servicios REST de la API pública PetStore. El objetivo principal fue validar el ciclo de vida completo de la información de forma dinámica, utilizando Karate DSL bajo un modelo de pruebas basado en datos (Data-Driven).
+
+Para lograr una mayor cobertura sin necesidad de duplicar código, se integró un archivo CSV con 10 registros de mascotas permitiendo que los mismos escenarios de prueba procesaran múltiples entradas, simulando con éxito un volumen de carga más cercano a la realidad de un sistema en producción.
+
+El proceso de automatización cubrió de manera integral las operaciones clave de la API:
+* Se generaron 10 registros mediante el método POST, verificando que cada respuesta del servidor coincidiera exactamente con los datos enviados.
+* A través del método GET, se consultó cada mascota por su ID, confirmando que la información almacenada se mantenía consistente y sin alteraciones.
+* Se realizaron actualizaciones masivas con el método PUT, modificando el nombre y el estado de las mascotas a "sold" (vendido).
+* Finalmente, se comprobó que el endpoint de búsqueda por estado recuperara correctamente los registros actualizados, cerrando así el flujo de negocio de forma exitosa.
+
+La ejecución fue un éxito rotundo, alcanzando un 100% de efectividad sin fallos demostrando que los endpoints responden según lo esperado y que las validaciones implementadas son sólidas. Sin embargo, dada la naturaleza pública de la API, se aplicó un criterio técnico preventivo al utilizar IDs únicos y controlados desde el archivo CSV, evitando colisiones con datos externos. 
+
+En conclusión, se entregó una solución de automatización robusta, escalable y con una lógica de prueba claramente separada de los datos, lista para ser integrada en procesos de mejora continua.
+

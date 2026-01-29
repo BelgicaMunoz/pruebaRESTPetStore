@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"features\/pruebaPetStore[1.1:25]","start":1769491566122,"end":1769491567393,"title":"features\/pruebaPetStore[1.1:25] 00:26:06.122-00:26:07.393 Validacion de API PetStore con post"},{"id":2,"group":1,"content":"features\/pruebaPetStore[2.1:36]","start":1769491567419,"end":1769491567766,"title":"features\/pruebaPetStore[2.1:36] 00:26:07.419-00:26:07.766 Consultar la mascota por ID"},{"id":3,"group":1,"content":"features\/pruebaPetStore[3.1:51]","start":1769491567783,"end":1769491568122,"title":"features\/pruebaPetStore[3.1:51] 00:26:07.783-00:26:08.122 Actualizar nombre y estatus a sold"},{"id":4,"group":1,"content":"features\/pruebaPetStore[4:55]","start":1769491568134,"end":1769491568598,"title":"features\/pruebaPetStore[4:55] 00:26:08.134-00:26:08.598 Consultar mascota por estatus sold"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

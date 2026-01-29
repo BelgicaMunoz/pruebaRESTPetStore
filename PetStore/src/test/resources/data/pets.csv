@@ -1,0 +1,11 @@
+id,name,status,categoryId,categoryName,photoUrl,tagId,tagName
+100000001,Luna,available,1,Dogs,https://img.test/luna.jpg,10,friendly
+100000002,Max,pending,1,Dogs,https://img.test/max.jpg,11,trained
+100000003,Bella,sold,2,Cats,https://img.test/bella.jpg,12,indoor
+100000004,Rocky,available,1,Dogs,https://img.test/rocky.jpg,13,guardian
+100000005,Milo,pending,3,Birds,https://img.test/milo.jpg,14,colorful
+100000006,Simba,sold,2,Cats,https://img.test/simba.jpg,15,lazy
+100000007,Nala,available,2,Cats,https://img.test/nala.jpg,16,playful
+100000008,Toby,sold,1,Dogs,https://img.test/toby.jpg,17,small
+100000009,Kiwi,pending,3,Birds,https://img.test/kiwi.jpg,18,talker
+100000010,Zeus,available,1,Dogs,https://img.test/zeus.jpg,19,strong

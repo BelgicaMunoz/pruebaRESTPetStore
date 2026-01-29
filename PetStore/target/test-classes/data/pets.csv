@@ -1,0 +1,2 @@
+id,name,status,categoryId,categoryName,photoUrl,tagId,tagName
+100000010,Zeus,available,1,Dogs,https://img.test/zeus.jpg,19,strong
